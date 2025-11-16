@@ -1,0 +1,5 @@
+.bg-dotted {
+  background-color: #ffffff;
+  background-image: radial-gradient(#000000 1px, transparent 1px);
+  background-size: 20px 20px;
+}
